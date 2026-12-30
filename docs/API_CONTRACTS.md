@@ -22,7 +22,7 @@ relatifs a l'URL de base de chaque service.
 ### Token JWT (Lab 9)
 
 Auth signe le token avec RS256. Les autres services le verifient sans appeler Auth,
-avec la cle publique et [`jwt_guard.py`](../services/auth/jwt_guard.py).
+avec la cle publique et [`jwt_guard.py`](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/auth/jwt_guard.py).
 
 | Claim | Valeur |
 |---|---|
@@ -61,7 +61,7 @@ Catalog et Inventory conservent le schema de validation FastAPI en HTTP 422.
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8081/docs`
 - Prefixe des operations : `/api/auth`
-- Contrat source : [services/auth/API_CONTRACT.md](../services/auth/API_CONTRACT.md)
+- Contrat source : [services/auth/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/auth/API_CONTRACT.md)
 
 ### Schema User
 
@@ -236,7 +236,7 @@ Erreurs, sous la forme `{"error":"...","message":"..."}` : `400`
 - URL de base : `http://localhost:8082`
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8082/docs`
-- Contrat source : [services/catalog/API_CONTRACT.md](../services/catalog/API_CONTRACT.md)
+- Contrat source : [services/catalog/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/catalog/API_CONTRACT.md)
 
 Les operations de lecture n'ont ni request body ni parametre query. Aucun token n'est
 requis. Headers : `Accept: application/json` recommande; pas de `Content-Type`
@@ -342,7 +342,7 @@ clients qui font des calculs directement avec `price`.
 - URL de base : `http://localhost:8083`
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8083/docs`
-- Contrat source : [services/inventory/API_CONTRACT.md](../services/inventory/API_CONTRACT.md)
+- Contrat source : [services/inventory/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/inventory/API_CONTRACT.md)
 
 Headers : pour les POST, `Content-Type: application/json`; `Accept: application/json`
 recommande.
@@ -483,7 +483,7 @@ Erreurs :
 - URL de base : `http://localhost:8084`
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8084/docs`
-- Contrat source : [services/orders/API_CONTRACT.md](../services/orders/API_CONTRACT.md)
+- Contrat source : [services/orders/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/orders/API_CONTRACT.md)
 
 Les erreurs de toutes les operations Orders ont la forme
 `{"message":"Description de l'erreur"}`. Request body sur POST/PATCH :
@@ -649,7 +649,7 @@ Format de chaque erreur : `{"message":"..."}`.
 - URL de base : `http://localhost:8085`
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8085/docs`
-- Contrat source : [services/payments/API_CONTRACT.md](../services/payments/API_CONTRACT.md)
+- Contrat source : [services/payments/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/payments/API_CONTRACT.md)
 
 Les erreurs ont le format `{"message":"..."}`. Aucune operation ne requiert actuellement
 un token. Header `Content-Type: application/json` requis pour POST; `Accept:
@@ -752,7 +752,7 @@ Succes : `200 OK`, objet **Payment** avec `"status":"REFUNDED"`.
 - URL de base : `http://localhost:8086`
 - Format : JSON UTF-8
 - Documentation interactive : `http://localhost:8086/docs`
-- Contrat source : [services/shipping/API_CONTRACT.md](../services/shipping/API_CONTRACT.md)
+- Contrat source : [services/shipping/API_CONTRACT.md](https://github.com/DOUAEM449/MSOA-E-com-Microservices/blob/main/services/shipping/API_CONTRACT.md)
 
 Les erreurs ont le format `{"message":"..."}`. Aucun token n'est valide par Shipping.
 Header `Content-Type: application/json` requis pour POST/PATCH; `Accept:
